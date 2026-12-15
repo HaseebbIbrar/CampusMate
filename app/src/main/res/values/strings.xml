@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CampusMate</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="welcome">Welcome Back!</string>
+    <string name="student_subtitle">Manage your academic life</string>
+    <string name="my_tasks">My Tasks</string>
+    <string name="attendance">Attendance</string>
+    <string name="add_assignment">Add Assignment</string>
+    <string name="view_tasks">View Tasks</string>
+    <string name="profile">Profile</string>
+</resources>
